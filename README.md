@@ -51,7 +51,8 @@ O CRC32 da ROM em português é igual ao da original (`FE23D253`). Isso é propo
 | Falas, história, epílogo, créditos, senha, título e avisos | Vistos no openMSX, indo direto para cada tela |
 | Senha verdadeira, anotada e digitada depois | Ainda não testada |
 | Partida do começo ao fim | Ainda não feita |
-| **MiSTer, MSX real e cartucho flash** | **Ainda sem teste registrado** |
+| MiSTer FPGA | Testado e funcionando, sem ir até o fim do jogo |
+| **MSX real e cartucho flash** | **Ainda sem teste registrado** |
 
 ## Encontrou um erro?
 

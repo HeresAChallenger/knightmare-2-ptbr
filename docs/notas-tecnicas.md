@@ -40,7 +40,7 @@ Fontes:
   Cada letra só pode ter 8 linhas: mais que isso, a sobra dá a volta e aparece embaixo durante a rolagem.
 - O número do mundo é escrito logo depois da lista do rótulo; em p03:BF0B ele cai na posição 20 da frase.
 - Testes: telas forçadas no openMSX e conferidas pela VRAM.
-- Não testado: MiSTer, partida completa, senha real digitada até o fim.
+- Testado no MiSTer (beta 2), sem ir até o fim. Não testado: partida completa, senha real digitada até o fim.
 
 ## Beta 2
 - "APERTE ESPAÇO" no título. A letra do título é outra (A = 0x21): o Ç ocupa o caractere 0x12 (algarismo 2, sem uso ali).
