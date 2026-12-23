@@ -71,7 +71,7 @@ A Enhanced v1.04 é uma versão melhorada por fãs, com gráficos de MSX2, músi
 
 O português ocupa o lugar do espanhol e já vem escolhido no menu de abertura. O inglês e o japonês continuam disponíveis.
 
-As telas principais e parte das descrições dos itens foram vistas no openMSX. Ainda não foram testados: partida completa, senha real, aviso "Retomei o mundo", MiSTer, MSX real e cartucho flash.
+A tradução foi testada no MiSTer. No openMSX, foram vistas as telas principais e parte das descrições dos itens. Ainda não há teste registrado de partida completa, senha real, aviso "Retomei o mundo", MSX real e cartucho flash.
 
 ## Encontrou um erro?
 
