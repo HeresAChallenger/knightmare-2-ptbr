@@ -1,0 +1,46 @@
+[Colar]: Quando Popolon usa isto... Por que você se veste de mulher?
+[Coroa]: Mesmo tocando no inimigo *Ugh*, você não perde vitalidade.
+[Elmo]: Mesmo tocando no inimigo *Ectoplasma*, você não perde vitalidade.
+[Remo]: Oooh! Dá para andar até num lugar desses?!!
+[Sapatos]: Os heróis passam a andar mais depressa.
+[Boneca decorativa]: Uma boneca que representa a ponte reluzente do amor.
+[Manto do sacerdote]: Sem ele, você perderia o senso de direção.
+[Sino]: Toca uma melodia misteriosa quando você se aproxima da porta do mundo que corresponde à Grande Chave que você tem.
+[Auréola do anjo]: De qualquer lugar do castelo ou dos mundos, a tecla RETURN na tela de inventário leva você de volta à sala do deus que guarda o jogo. Mas não funciona durante a luta contra um Grande Demônio.
+[Vela]: Sem ela, você não vê coisas que deveriam estar ali...!?
+[Armadura]: Mesmo tocando no inimigo *Broto de bambu*, você não perde vitalidade.
+[Tapete]: Por exemplo, sobre o fogo e dentro da água...!
+[Elmo com viseira]: Este você vai querer.
+[Lâmpada]: O lugar do Grande Demônio pisca em azul no mapa da tela de inventário.
+[Vaso]: Os heróis ganham experiência duas vezes mais rápido.
+[Pingente]: Será que melhora a sua habilidade com a espada?
+[Brincos]: Cada enfeite de Afrodite que você usa dá uma das habilidades especiais dela.
+[Bracelete]: Do mesmo modo, este também dá uma das habilidades de Afrodite.
+[Anel]: Este deixa tudo bem claro.
+[Bíblia]: Algo acontece quando você aperta a tecla CTRL.
+[Harpa]: Que moleza! Deve ajudar principalmente Afrodite.
+[Triângulo]: Mesmo tocando no inimigo *Vapor*, você não perde vitalidade.
+[Trombeta de concha]: Será que, com isto, até Afrodite fica parecendo homem?
+[Jarro de água]: Mesmo tocando no inimigo *Fogo*, você não perde vitalidade.
+[Sabre]: Dobra o dano causado aos inimigos.
+[Adaga]: Quem é o seu pior inimigo? Com esta adaga, você o derrota num piscar de olhos!
+[Pena]: Na tela de inventário, as teclas de 1 a 9 levam você à porta do mundo de mesmo número. *Mas só aos mundos com a porta já aberta.*
+[Escudo de cobre]: Com este escudo, você bloqueia os tiros dos demônios menores.
+[Pão e água]: Vamos empurrar com a força dos dois!
+[Sal]: Há um templo no castelo em que só se entra depois de se purificar com sal.
+[Água benta]: Cai pela metade o número de golpes para derrotar o Grande Demônio. Há uma em cada mundo. Só funciona na luta contra o Grande Demônio daquele mundo.
+[Capa]: Na luta contra o Grande Demônio, os heróis sofrem só metade do dano. Há uma em cada mundo. Só funciona na luta contra o Grande Demônio daquele mundo.
+[Cajado mágico]: Na luta contra o Grande Demônio, as flechas *e os outros tiros* não diminuem. Há um em cada mundo. Só funciona na luta contra o Grande Demônio daquele mundo.
+[Mapa]: Há um em cada mundo. A tela de inventário mostra o mapa do mundo inteiro. A posição dos heróis pisca em vermelho.
+[Crucifixo]: Este item tem um papel vital nesta história.
+[Grande Chave]: Há uma em cada mundo. É necessária para abrir a porta dos mundos e também aumenta a vitalidade dos heróis. Aparece quando você derrota um Grande Demônio.
+[Escudo de prata]: Com este escudo, você bloqueia os tiros dos demônios menores e médios.
+[Escudo de ouro]: Com este escudo, você bloqueia os tiros de todos os demônios. Mas ele não protege dos tiros de Galious.
+[Afrodite]: Sabe nadar, atira até 3 flechas de cerâmica seguidas e coloca 3 minas... mas o pulo é baixo e sempre igual, e ela é fraca contra pedras.
+[Popolon]: Não sabe nadar, mas passa pelas portas giratórias. Pula mais alto quanto mais tempo você segura -para cima-.
+[Flecha]: Arma rápida e potente.
+[Flecha de cerâmica]: Feita de cerâmica, atravessa os inimigos.
+[Fogo giratório]: Dá a volta no piso em que o herói está.
+[Fogo]: Corre pelo piso e depois desce para o piso de baixo.
+[Mina]: Uma arma potente. A explosão também fere os heróis, então tome cuidado.
+[Lupa]: Importante para achar feitiços gravados nas lápides.

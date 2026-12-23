@@ -45,3 +45,11 @@ Fontes:
 ## Beta 2
 - "APERTE ESPAÇO" no título. A letra do título é outra (A = 0x21): o Ç ocupa o caractere 0x12 (algarismo 2, sem uso ali).
   Quem o carrega é uma rotina no banco 14, logo depois dos acentos, chamada no fim de p00:5E34.
+
+## Versão Enhanced v1.04, beta 1
+- Mapper Konami SCC (0x5000, 0x7000, 0x9000, 0xB000). Banco 18 roda na RAM, em 0x2000. Idioma em 0x002B: 0 japonês, 1 inglês, 2 espanhol (agora português). ROM 0x1B: idioma inicial + 1.
+- Fonte: banco 22, comprimida (RLE da Konami); a cópia com acentos fica no banco 12, que era vazio. Tabela código -> desenho em 18:0751.
+- Textos: história e epílogo no banco 11; itens e falas nos bancos 62 e 63 (três idiomas seguidos, separados por FF); rótulos no banco 1; menu em 18:187C.
+- História e epílogo: a linha 6 precisa ficar vazia, senão aparece cortada na rolagem (volta da VRAM).
+- GAME OVER e nomes dos deuses eram comuns aos idiomas: há duas rotinas pequenas na tabela de letras (códigos 0A e A5).
+- Tamanho livre: 2.556 bytes nos bancos 62 e 63, 3 no epílogo, 75 na história.

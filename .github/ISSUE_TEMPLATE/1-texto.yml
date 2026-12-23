@@ -29,6 +29,7 @@ body:
     id: versao
     attributes:
       label: Versão da tradução
+      description: Se for a versão Enhanced (MSX2), escreva "Enhanced beta 1".
       value: beta 2
     validations:
       required: true
