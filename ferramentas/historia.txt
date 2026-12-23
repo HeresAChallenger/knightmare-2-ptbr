@@ -1,0 +1,16 @@
+# Texto que rola: até 28 letras, centralizado; "=" fixa na coluna 2; "@n" n linhas vazias (de meia fila); "!n" espera; "$" cala a música
+HISTÓRIA
+@2
+=POPOLON FOI AO MONTE ATOS
+=SALVAR AFRODITE, RAPTADA POR
+=HUDNOS. MAS ERA UMA CILADA
+=DE GALIOUS. NA AUSÊNCIA DE
+=POPOLON, ELE ATACOU O
+=CASTELO, RAPTOU E PRENDEU O
+=BEBÊ CELESTE QUE NASCERIA
+=DE POPOLON E AFRODITE ANOS
+=MAIS TARDE...
+!255
+@10
+$
+@14
